@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-03-01T17:39:32.391300+05:30 by Eclipse SUMO GUI 1.25.0
+<sumoConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
+
+    <input>
+        <net-file value="New_Network.net.xml"/>
+        <route-files value="New_Network.rou.xml"/>
+        <additional-files value="New_Network.add.xml"/>
+    </input>
+
+    <time>
+        <step-length value="1"/>
+    </time>
+
+    <traci_server>
+        <remote-port value="52161"/>
+    </traci_server>
+
+    <gui_only>
+        <delay value="0"/>
+    </gui_only>
+
+</sumoConfiguration>
+-->
+
+<detector xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/det_e2_file.xsd">
+   <interval begin="0.00" end="124.00" id="Node2_7_SB_1" sampledSeconds="285.84" nVehEntered="10" nVehLeft="6" nVehSeen="10" meanSpeed="0.87" meanTimeLoss="26.74" meanOccupancy="37.75" maxOccupancy="66.67" meanMaxJamLengthInVehicles="1.81" meanMaxJamLengthInMeters="12.09" maxJamLengthInVehicles="4" maxJamLengthInMeters="28.18" jamLengthInVehiclesSum="224" jamLengthInMetersSum="1498.64" meanHaltingDuration="18.23" maxHaltingDuration="31.00" haltingDurationSum="237.00" meanIntervalHaltingDuration="18.23" maxIntervalHaltingDuration="31.00" intervalHaltingDurationSum="237.00" startedHalts="13.00" meanVehicleNumber="2.36" maxVehicleNumber="4" />
+</detector>
+ begin="300.00" end="324.00" id="Node2_7_SB_1" sampledSeconds="50.29" nVehEntered="3" nVehLeft="0" nVehSeen="4" meanSpeed="1.04" meanTimeLoss="11.72" meanOccupancy="35.40" maxOccupancy="66.67" meanMaxJamLengthInVehicles="1.58" meanMaxJamLengthInMeters="9.70" maxJamLengthInVehicles="4" maxJamLengthInMeters="27.55" jamLengthInVehiclesSum="38" jamLengthInMetersSum="232.85" meanHaltingDuration="10.50" maxHaltingDuration="22.00" haltingDurationSum="42.00" meanIntervalHaltingDuration="10.50" maxIntervalHaltingDuration="22.00" intervalHaltingDurationSum="42.00" startedHalts="4.00" meanVehicleNumber="2.12" maxVehicleNumber="4" />
+</detector>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-03-01T17:39:32.389532+05:30 by Eclipse SUMO GUI 1.25.0
+<sumoConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
+
+    <input>
+        <net-file value="New_Network.net.xml"/>
+        <route-files value="New_Network.rou.xml"/>
+        <additional-files value="New_Network.add.xml"/>
+    </input>
+
+    <time>
+        <step-length value="1"/>
+    </time>
+
+    <traci_server>
+        <remote-port value="52161"/>
+    </traci_server>
+
+    <gui_only>
+        <delay value="0"/>
+    </gui_only>
+
+</sumoConfiguration>
+-->
+
+<detector xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/det_e2_file.xsd">
+   <interval begin="0.00" end="124.00" id="Node2_12_WB_1" sampledSeconds="53.32" nVehEntered="4" nVehLeft="3" nVehSeen="4" meanSpeed="2.55" meanTimeLoss="10.76" meanOccupancy="6.06" maxOccupancy="16.67" meanMaxJamLengthInVehicles="0.26" meanMaxJamLengthInMeters="1.06" maxJamLengthInVehicles="1" maxJamLengthInMeters="4.17" jamLengthInVehiclesSum="32" jamLengthInMetersSum="131.65" meanHaltingDuration="11.67" maxHaltingDuration="27.00" haltingDurationSum="35.00" meanIntervalHaltingDuration="11.67" maxIntervalHaltingDuration="27.00" intervalHaltingDurationSum="35.00" startedHalts="3.00" meanVehicleNumber="0.45" maxVehicleNumber="1" />
+</detector>
+rval begin="300.00" end="324.00" id="Node2_12_WB_1" sampledSeconds="36.38" nVehEntered="0" nVehLeft="1" nVehSeen="2" meanSpeed="0.27" meanTimeLoss="17.72" meanOccupancy="20.64" maxOccupancy="27.37" meanMaxJamLengthInVehicles="1.33" meanMaxJamLengthInMeters="6.70" maxJamLengthInVehicles="2" maxJamLengthInMeters="10.72" jamLengthInVehiclesSum="32" jamLengthInMetersSum="160.78" meanHaltingDuration="25.33" maxHaltingDuration="50.00" haltingDurationSum="76.00" meanIntervalHaltingDuration="11.00" maxIntervalHaltingDuration="13.00" intervalHaltingDurationSum="33.00" startedHalts="1.00" meanVehicleNumber="1.54" maxVehicleNumber="2" />
+</detector>
